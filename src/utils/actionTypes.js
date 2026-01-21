@@ -1,0 +1,8 @@
+
+const ACTION_TYPES = {
+    UPDATE_STATUS: 'UPDATE_STATUS',
+    ADD_TASK: 'ADD_TASK',
+    DELETE_TASK: 'DELETE_TASK'
+}
+
+export default ACTION_TYPES
